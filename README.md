@@ -33,6 +33,6 @@ I’m focused on building reliable backend systems, improving software architect
 
 ## Contact
 
-* LinkedIn: linkedin.com/in/reza-talemi
+* LinkedIn: https://linkedin.com/in/reza-talemi
 * Portfolio: https://mrRamezanzad.github.io/resume
 * Email: [reza.talemi.work@gmail.com](mailto:reza.talemi.work@gmail.com)
