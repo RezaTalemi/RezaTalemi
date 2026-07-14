@@ -1,38 +1,35 @@
-# Hi, I'm Reza Talemi
+# Hi, I'm Reza Talemi 👋
 
-**Senior Software Engineer | Node.js | TypeScript | Backend Architecture | DDD | Microservices**
+### Senior Software Engineer · Node.js · TypeScript · DDD · Microservices
 
-I’m a software engineer with 7+ years of experience building scalable web applications, backend systems, admin panels, reporting tools, and production-ready services.
+I design and deliver scalable backend and full-stack systems—from domain architecture and APIs to data pipelines, deployment, and production infrastructure. I bring **7+ years of experience**, hands-on technical leadership, and a product-minded approach to engineering.
 
-My strongest focus is backend engineering with **Node.js, TypeScript, NestJS, AdonisJS, MongoDB, Redis, RabbitMQ, Kafka, Docker, Kubernetes, and CI/CD**. I also have strong full-stack experience with **Vue, Nuxt, React, and Next.js**, which helps me design practical APIs and collaborate effectively across the full product lifecycle.
+Currently based in Tehran and **open to remote and relocation opportunities in Europe**.
 
-## What I Work On
+## Selected impact
 
-* Backend architecture and API design
-* Domain-Driven Design and clean business logic
-* Microservices and event-driven systems
-* Authentication, authorization, and RBAC
-* Background jobs and queue-based workflows
-* Database design, reporting, and performance optimization
-* Dockerized applications and production deployments
-* Admin panels and full-stack business platforms
+- Led and mentored a team of **7+ developers** across enterprise platforms.
+- Built SEO-focused workflows that contributed to **30% growth in ranking and views**.
+- Designed asynchronous reporting, notification, and background-processing pipelines.
+- Built adaptive **FFmpeg** video processing for multiple connection speeds and bitrates.
+- Delivered production systems from backend architecture through containerized deployment.
 
-## Tech Stack
+## Engineering focus
 
-**Backend:** Node.js, TypeScript, NestJS, AdonisJS, Express.js
-**Frontend:** Vue.js, Nuxt.js, React, Next.js
-**Databases:** MongoDB, PostgreSQL, MySQL, Redis
-**Messaging:** RabbitMQ, Kafka, BullMQ
-**DevOps:** Docker, Docker Compose, Kubernetes, Nginx, Linux, CI/CD
-**Testing:** Jest, Supertest, Unit Testing, Integration Testing
-**Architecture:** DDD, Microservices, Event-Driven Architecture, REST APIs
+| Area | Technologies |
+| --- | --- |
+| Backend | Node.js, TypeScript, NestJS, AdonisJS, Express.js |
+| Architecture | DDD, Clean Architecture, Microservices, Event-Driven Systems |
+| Data | MongoDB, PostgreSQL, MySQL, Redis, Prisma, Elasticsearch |
+| Messaging | RabbitMQ, Kafka, BullMQ |
+| Delivery | Docker, Kubernetes, Linux, Nginx, Jenkins, CI/CD |
+| Frontend | Vue.js, Nuxt.js, React, Next.js |
+| Quality | Jest, Supertest, Unit, Integration, and E2E Testing |
 
-## Current Focus
+## What I care about
 
-I’m focused on building reliable backend systems, improving software architecture, and working with teams that care about clean code, performance, scalability, and maintainable engineering practices.
+Clear domain boundaries, pragmatic architecture, reliable production systems, thoughtful code review, and helping engineering teams ship maintainable software.
 
-## Contact
+## Let's connect
 
-* LinkedIn: https://linkedin.com/in/reza-talemi
-* Portfolio: https://mrRamezanzad.github.io/resume
-* Email: [reza.talemi.work@gmail.com](mailto:reza.talemi.work@gmail.com)
+[Portfolio](https://rezatalemi.github.io/portfolio) · [LinkedIn](https://linkedin.com/in/reza-talemi) · [Email](mailto:reza.talemi.work@gmail.com)
