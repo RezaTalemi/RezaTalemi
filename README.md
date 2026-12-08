@@ -1,8 +1,8 @@
 # Hi, I'm Reza Talemi 👋
 
-### Senior Software Engineer · Node.js · TypeScript · DDD · Microservices
+### Senior Software Engineer · Node.js · TypeScript · Domain-Driven Design · AI Engineering
 
-I design and deliver scalable backend and full-stack systems—from domain architecture and APIs to data pipelines, deployment, and production infrastructure. I bring **7+ years of experience**, hands-on technical leadership, and a product-minded approach to engineering.
+I design and deliver scalable backend and full-stack systems—from domain architecture and APIs to data pipelines, deployment, and production infrastructure. I bring **7+ years of experience**, hands-on technical leadership, and a product-minded approach to engineering. Domain-driven design keeps the model explicit; AI engineering is how I place intelligent features inside those same production boundaries.
 
 Currently based in Tehran and **open to remote and relocation opportunities in Europe**.
 
@@ -19,7 +19,8 @@ Currently based in Tehran and **open to remote and relocation opportunities in E
 | Area | Technologies |
 | --- | --- |
 | Backend | Node.js, TypeScript, NestJS, AdonisJS, Express.js |
-| Architecture | DDD, Clean Architecture, Microservices, Event-Driven Systems |
+| Architecture | Domain-Driven Design, Clean Architecture, Microservices, Event-Driven Systems |
+| AI engineering | LLM-backed product features, evaluation, and production integration |
 | Data | MongoDB, PostgreSQL, MySQL, Redis, Prisma, Elasticsearch |
 | Messaging | RabbitMQ, Kafka, BullMQ |
 | Delivery | Docker, Kubernetes, Linux, Nginx, Jenkins, CI/CD |
@@ -28,7 +29,7 @@ Currently based in Tehran and **open to remote and relocation opportunities in E
 
 ## What I care about
 
-Clear domain boundaries, pragmatic architecture, reliable production systems, thoughtful code review, and helping engineering teams ship maintainable software.
+Clear domain boundaries, pragmatic architecture, careful AI engineering inside those boundaries, reliable production systems, thoughtful code review, and helping engineering teams ship maintainable software.
 
 ## Let's connect
 
